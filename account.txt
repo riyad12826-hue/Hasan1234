@@ -1,7 +1,119 @@
-🍪 FACEBOOK LOGIN COOKIES
-
-Bot-কে তোমার Facebook অ্যাকাউন্ট দিয়ে চালাতে চাইলে এখানে Facebook Login Cookie পেস্ট করো।
-
-🤖 চাইলে Deploy করার পর Agent-এর মাধ্যমেও Cookie দেওয়া যাবে—যদি সেই অপশনটি চালু থাকে।
-
-🔒 সতর্কতা: Cookie কখনো কারও সঙ্গে শেয়ার করবে না। এটি তোমার Facebook Password-এর মতোই গোপনীয়।
+[
+    {
+        "key": "dbln",
+        "value": "%7B%2261597330615669%22%3A%22JQ3i1nVZ%22%7D",
+        "domain": "facebook.com",
+        "path": "/login/device-based/",
+        "hostOnly": false,
+        "creation": "2026-12-29T07:18:07.376Z",
+        "lastAccessed": "2026-12-29T07:18:07.376Z"
+    },
+    {
+        "key": "sb",
+        "value": "lBjealwpohHuCykf0pnWTm82",
+        "domain": "facebook.com",
+        "path": "/",
+        "hostOnly": false,
+        "creation": "2026-12-29T07:18:07.376Z",
+        "lastAccessed": "2026-12-29T07:18:07.376Z"
+    },
+    {
+        "key": "vpd",
+        "value": "v1%3B656x360x2",
+        "domain": "facebook.com",
+        "path": "/",
+        "hostOnly": false,
+        "creation": "2026-12-29T07:18:07.376Z",
+        "lastAccessed": "2026-12-29T07:18:07.376Z"
+    },
+    {
+        "key": "ps_l",
+        "value": "1",
+        "domain": "facebook.com",
+        "path": "/",
+        "hostOnly": false,
+        "creation": "2026-12-29T07:18:07.376Z",
+        "lastAccessed": "2026-12-29T07:18:07.376Z"
+    },
+    {
+        "key": "ps_n",
+        "value": "1",
+        "domain": "facebook.com",
+        "path": "/",
+        "hostOnly": false,
+        "creation": "2026-12-29T07:18:07.376Z",
+        "lastAccessed": "2026-12-29T07:18:07.376Z"
+    },
+    {
+        "key": "wl_cbv",
+        "value": "v2%3Bclient_version%3A3347%3Btimestamp%3A1793729976",
+        "domain": "facebook.com",
+        "path": "/",
+        "hostOnly": false,
+        "creation": "2026-12-29T07:18:07.376Z",
+        "lastAccessed": "2026-12-29T07:18:07.376Z"
+    },
+    {
+        "key": "pas",
+        "value": "61595247640029%3ATaNDmnxre9%2C61595747386112%3ABsPcOChAGD%2C61596103650726%3ARsxaOH6Tj6%2C61596098345924%3AkCkY4Si9R1",
+        "domain": "facebook.com",
+        "path": "/",
+        "hostOnly": false,
+        "creation": "2026-12-29T07:18:07.376Z",
+        "lastAccessed": "2026-12-29T07:18:07.376Z"
+    },
+    {
+        "key": "datr",
+        "value": "pQsDa_QJ3p65YSFnbx_N077i",
+        "domain": "facebook.com",
+        "path": "/",
+        "hostOnly": false,
+        "creation": "2026-12-29T07:18:07.376Z",
+        "lastAccessed": "2026-12-29T07:18:07.376Z"
+    },
+    {
+        "key": "c_user",
+        "value": "61597330615669",
+        "domain": "facebook.com",
+        "path": "/",
+        "hostOnly": false,
+        "creation": "2026-12-29T07:18:07.376Z",
+        "lastAccessed": "2026-12-29T07:18:07.376Z"
+    },
+    {
+        "key": "fr",
+        "value": "1IV4jatEnyJNO6JWy.AWe56V2nZtwNX9TG1r2tbCf0JXVi1eAB0b2FRW7dM8FxFXXr7Yk.BrM13j..AAA.0.0.BrM13j.AWf9mXPVvosdqX-VoB7kx_O3urs",
+        "domain": "facebook.com",
+        "path": "/",
+        "hostOnly": false,
+        "creation": "2026-12-29T07:18:07.376Z",
+        "lastAccessed": "2026-12-29T07:18:07.376Z"
+    },
+    {
+        "key": "xs",
+        "value": "36%3AfFm_b7CG1A1Lzw%3A2%3A1797349602%3A-1%3A-1%3A%3AAc20FchAhhhon5p1YMzjaxXSDbMzaXwyQouqGObzgw",
+        "domain": "facebook.com",
+        "path": "/",
+        "hostOnly": false,
+        "creation": "2026-12-29T07:18:07.376Z",
+        "lastAccessed": "2026-12-29T07:18:07.376Z"
+    },
+    {
+        "key": "wd",
+        "value": "980x2069",
+        "domain": "facebook.com",
+        "path": "/",
+        "hostOnly": false,
+        "creation": "2026-12-29T07:18:07.376Z",
+        "lastAccessed": "2026-12-29T07:18:07.376Z"
+    },
+    {
+        "key": "presence",
+        "value": "C%7B%22t3%22%3A%5B%5D%2C%22utc3%22%3A1798528542698%2C%22v%22%3A1%7D",
+        "domain": "facebook.com",
+        "path": "/",
+        "hostOnly": false,
+        "creation": "2026-12-29T07:18:07.377Z",
+        "lastAccessed": "2026-12-29T07:18:07.377Z"
+    }
+]
